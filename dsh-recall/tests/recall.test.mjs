@@ -557,7 +557,7 @@ test('invalid arguments are rejected before reading the corpus', async () => {
     readHistoryEvent({ sessionsRoot, sessionId: 'session-future', seq: 0 }),
     (error) => error instanceof RecallError && error.code === 'UNSUPPORTED_FORMAT',
   )
-  assert.equal(defaultSessionsRoot({ DSH_HOME: 'C:\\dsh-home' }), path.join('C:\\dsh-home', 'sessions'))
+  assert.equal(defaultSessionsRoot({ DSH_HOME: tempRoot }), path.join(tempRoot, 'sessions'))
   assert.equal(defaultSessionsRoot({ DSH_RECALL_SESSIONS_ROOT: 'C:\\custom' }), path.resolve('C:\\custom'))
 })
 
