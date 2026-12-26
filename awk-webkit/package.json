@@ -1,0 +1,50 @@
+{
+  "name": "@local/awk-webkit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Web search, content extraction and opt-in browser scripting for DeepSeek Harness.",
+  "type": "module",
+  "main": "./host/index.js",
+  "scripts": {
+    "test": "npm --prefix .. test"
+  },
+  "exports": {
+    ".": "./host/index.js",
+    "./tools": "./host/index.js",
+    "./client": "./client/client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "host/index.js",
+    "host/config.js",
+    "host/tools.js",
+    "host/log.js",
+    "host/schema.js",
+    "host/config-schema.js",
+    "host/settings.js",
+    "host/settings-runtime.js",
+    "host/clash.js",
+    "host/chrome.js",
+    "client/client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "vendor/**"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  }
+}

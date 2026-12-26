@@ -1,0 +1,11 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="15.5" cy="15.5" r="8.6" stroke="url(#recall-lens)" stroke-width="2.8"/>
+  <path d="M15.5 10.2V15.5L19.1 17.8" stroke="url(#recall-lens)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M21.9 21.9L30.2 30.2" stroke="url(#recall-lens)" stroke-width="3.2" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="recall-lens" x1="8" y1="6" x2="28" y2="30" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4B9AF5"/>
+      <stop offset="1" stop-color="#3E55D8"/>
+    </linearGradient>
+  </defs>
+</svg>

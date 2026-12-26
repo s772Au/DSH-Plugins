@@ -1,0 +1,34 @@
+{
+  "name": "@awk/security",
+  "version": "0.1.0",
+  "description": "AWK security layer: SSRF guard, size/decompression-bomb guard, HTML sanitizer, prompt-injection detection, audit logging and a unified security gate",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@awk/core": "file:../awk-core",
+    "js-yaml": "^4.1.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^20.14.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "private": true
+}

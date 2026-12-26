@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Delete session",
+    "description": "Adds Delete session to the ••• menu on every session row. After confirmation it permanently removes the conversation log, sidebar entry, archive and pin references, and cached projections; a loaded idle session is released first. Stop running work before deleting. Files, attachments, forks, child sessions, and other plugins' own references are left in place. Only the JSONL session store is supported, and only the local owner can use this action."
+  }
+}

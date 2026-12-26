@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Recall 历史检索",
+    "description": "添加只读的 recall 工具与终端 CLI，可检索当前 DSH Home 下全部可读的 v4 JSONL 会话日志，覆盖其他工作区、子会话及被压缩或遮蔽的事件。recall 的 search 对消息、工具调用与结果、待办和轮次错误做字面、忽略大小写、空白宽松的匹配，query 可传一个词或最多 8 个候选（候选之间是「或」），不传 session_id 时每会话返回最佳命中，传入时返回逐条命中；list 按最近活动列出会话；read 返回一条完整原始事件及前后摘要（可能较大），或用 format=text 只取可检索文本；scope=workspace 把 search 与 list 限定在当前会话的工作目录。recall 工具也检索实时内存事件，并排除正在执行的本次调用；插件不修改会话日志，DSH 仍会正常记录调用与结果。为了加速重复检索，插件会在 DSH Home 的 recall-cache 下维护派生缓存，可用 DSH_RECALL_NO_CACHE=1 关闭，检索结果不依赖缓存。DSH 模型 shell 调用注入 DSH_RECALL_BIN，持久终端请直接运行已安装的 recall.cmd。限制：不搜索推理块、图片或会话标题；批量 search/list 会带警告跳过不可读或不支持的日志。"
+  }
+}

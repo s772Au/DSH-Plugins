@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Skill manager",
+    "description": "Adds a “Skills” entry to the sidebar that opens a skill management page: search and filter every skill DSH can see, read its description and SKILL.md, select several at once to enable, disable or delete them, and create or import skills (a folder, Markdown files, a pasted SKILL.md or a link). The list covers the registry's global layer, every agent preset's scope with every workspace directory, and every live session's scope. A disabled skill disappears from the model catalog, the skill tool and the / menu of every live session, whatever its source, bundled skills included. Deleting removes the files of user, project and custom skills; bundled and runtime skills can only be disabled. Only the local owner can use it. A session that is not open yet keeps a disabled skill in its / menu until its agent is created, and an already open session keeps its cached / menu until that session's catalog is fetched again (new session, preset switch or page refresh)."
+  }
+}

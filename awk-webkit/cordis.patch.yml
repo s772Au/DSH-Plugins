@@ -1,0 +1,22 @@
+# @local/awk-webkit bundle patch (DSH ^0.3.0-rc.2).
+#
+# The bundle only adds host-level rows. It deliberately does not override any
+# shipped agent preset: since DSH 0.2.3-alpha.2, a host tool registration is
+# inherited by Agent scopes, and overriding presets would freeze stale copies of
+# the shipped plugin lists (dropping newly shipped tools and prompt settings).
+#
+# - `awk-webkit-config` is the exact package-root row. It publishes the
+#   `awkSettings` service and is the row whose Config the Settings / Plugin
+#   Manager page edits (`@local/awk-webkit#awk-webkit-config`). Its package-root
+#   specifier also lets dsh-client-modules compose the browser half.
+# - `awk-webkit` (the `./tools` export) mounts the tools at host scope and binds
+#   agent-scope shadows for `web_search` / `web_fetch`, so AWK replaces the
+#   built-ins for every Agent without touching the preset declarations.
+- insert:
+    - id: awk-webkit-config
+      name: '@local/awk-webkit'
+      config:
+        configOnly: true
+    - id: awk-webkit
+      name: '@local/awk-webkit/tools'
+      config: {}

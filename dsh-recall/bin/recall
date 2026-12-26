@@ -1,0 +1,6 @@
+#!/bin/sh
+SCRIPT_DIR=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+if [ -n "${DSH_NODE_EXECUTABLE:-}" ]; then
+  ELECTRON_RUN_AS_NODE=1 exec "$DSH_NODE_EXECUTABLE" "$SCRIPT_DIR/recall.mjs" "$@"
+fi
+exec node "$SCRIPT_DIR/recall.mjs" "$@"

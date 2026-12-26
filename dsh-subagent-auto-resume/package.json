@@ -1,0 +1,27 @@
+{
+  "name": "@local/dsh-subagent-auto-resume",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Resume continuable subagents whose turns were interrupted by a DSH Host restart.",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "icon.svg"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

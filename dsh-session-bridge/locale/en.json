@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session bridge",
+    "description": "Lets you link conversations into channels so they can message each other. Run /bridge <session-id> [...] in a conversation to link it with the others (add --one-way for a one-way channel, or off to remove its channels), or open the Bridge panel in the sidebar to create and remove channels graphically; both show each end's working directory and mark a channel whose ends differ. Only a conversation with a channel gets the session_bridge_send tool; an unlinked conversation never sees it. A message enters the recipient's own context as a user message that names the sender, wakes the recipient, and shows the sender's title, session id, and the message's kind and id above it. A message can carry a kind (request, notify, reply) and reply_to; with wake: false it is delivered without waking the recipient and waits in that conversation's mailbox until you next write there, where session_bridge_inbox lists what is unread. After 12 automatic messages in one exchange the recipient is no longer woken until you prompt it (maxAutoHops in the plugin config changes the limit); hops are counted per channel. Messaging a conversation that is not open resumes it."
+  }
+}

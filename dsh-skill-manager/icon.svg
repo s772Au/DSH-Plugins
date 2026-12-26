@@ -1,0 +1,11 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="5" y="5" width="26" height="26" rx="7" fill="url(#skill-manager-card)"/>
+  <path d="M16.5 8.6L18.25 14.75L24.4 16.5L18.25 18.25L16.5 24.4L14.75 18.25L8.6 16.5L14.75 14.75L16.5 8.6Z" fill="#FFFFFF"/>
+  <path d="M25.5 22.6V28.4M22.6 25.5H28.4" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="skill-manager-card" x1="7" y1="7" x2="29" y2="29" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7CB7FF"/>
+      <stop offset="1" stop-color="#3E58D6"/>
+    </linearGradient>
+  </defs>
+</svg>

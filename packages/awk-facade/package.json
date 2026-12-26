@@ -1,0 +1,48 @@
+{
+  "name": "@awk/facade",
+  "version": "0.1.0",
+  "description": "AWK unified tool facade: Web_Search / Web_Fetch / Web_Script for LLM function calling",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "keywords": [
+    "awk",
+    "facade",
+    "web-search",
+    "web-fetch",
+    "web-script",
+    "tool-definitions",
+    "function-calling"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@awk/core": "file:../awk-core"
+  },
+  "optionalDependencies": {
+    "@awk/anticrawl": "file:../awk-anticrawl",
+    "@awk/extract": "file:../awk-extract",
+    "@awk/script": "file:../awk-script",
+    "@awk/search": "file:../awk-search",
+    "@awk/security": "file:../awk-security"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "private": true
+}

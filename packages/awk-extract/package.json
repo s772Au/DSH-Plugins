@@ -1,0 +1,55 @@
+{
+  "name": "@awk/extract",
+  "version": "0.1.0",
+  "description": "AWK Web_Fetch content extraction: Readability + heuristic fallback, linkedom/Playwright rendering, Turndown Markdown/GFM serialization",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "keywords": [
+    "content-extraction",
+    "readability",
+    "playwright",
+    "turndown",
+    "markdown",
+    "web-scraping"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@awk/core": "file:../awk-core",
+    "@mozilla/readability": "0.6.0",
+    "linkedom": "0.18.15",
+    "playwright-core": "^1.64.1",
+    "turndown": "^7.1.2",
+    "turndown-plugin-gfm": "^1.0.2",
+    "zod": "^4.6.7"
+  },
+  "peerDependencies": {
+    "playwright": "^1.40.0"
+  },
+  "peerDependenciesMeta": {
+    "playwright": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "@types/turndown": "^5.0.4"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "private": true
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Subagent resume",
+    "description": "After a DSH restart, resumes interrupted continuable subagents: waits for their original conversation to be online as the tree root, then reattaches each child to its existing subagent tree through the subagent manager so completion notices still reach its direct parent. Uses model calls. One-shot and external subagents are not resumed. Turning the plugin off stops new running markers; re-enabling recovers previously stored markers."
+  }
+}

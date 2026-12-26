@@ -1,0 +1,30 @@
+{
+  "name": "@local/dsh-recall",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Read-only full-history recall across all DSH sessions, with a model-facing recall tool, terminal CLI, and a derived search cache.",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./bin/*": "./bin/*"
+  },
+  "files": [
+    "index.js",
+    "lib/**/*.mjs",
+    "bin/*",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "icon.svg"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

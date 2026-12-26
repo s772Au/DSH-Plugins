@@ -1,0 +1,3 @@
+- insert:
+    - id: subagent-auto-resume
+      name: '@local/dsh-subagent-auto-resume'

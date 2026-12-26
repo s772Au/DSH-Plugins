@@ -1,0 +1,46 @@
+{
+  "name": "@awk/search",
+  "version": "0.1.0",
+  "description": "Unified search service with multiple backends, RRF fusion, deduplication, circuit breaker, and multi-level caching",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "keywords": [
+    "search",
+    "tavily",
+    "searxng",
+    "serper",
+    "rrf",
+    "fusion",
+    "deduplication",
+    "circuit-breaker",
+    "cache"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@awk/core": "file:../awk-core",
+    "axios": "^1.7.2",
+    "ioredis": "^5.4.1",
+    "js-yaml": "^4.1.0",
+    "pino": "^9.1.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^20.14.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "private": true
+}

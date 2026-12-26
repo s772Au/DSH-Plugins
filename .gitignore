@@ -1,0 +1,17 @@
+/node_modules/
+/packages/*/node_modules/
+/packages/*/dist/
+**/.env*
+**/*.log
+**/*.key
+**/*.pem
+**/*.sqlite*
+**/.*probe*.json
+**/.save-error.json
+**/.dsh/
+**/awk-config.yaml
+**/clash.yaml
+*.tsbuildinfo
+*.zip
+.DS_Store
+/dsh-subagent-auto-resume/tests/mock-llm/

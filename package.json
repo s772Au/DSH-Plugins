@@ -1,0 +1,28 @@
+{
+  "name": "dsh-plugins",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=24"
+  },
+  "workspaces": [
+    "packages/awk-core",
+    "packages/awk-security",
+    "packages/awk-extract",
+    "packages/awk-search",
+    "packages/awk-script",
+    "packages/awk-facade"
+  ],
+  "devDependencies": {
+    "typescript": "~5.9.3"
+  },
+  "scripts": {
+    "build": "npm run build --workspaces",
+    "test": "node scripts/check.mjs"
+  },
+  "overrides": {
+    "htmlparser2": "12.0.0",
+    "css-what": "8.1.0"
+  }
+}

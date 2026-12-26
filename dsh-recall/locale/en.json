@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Recall history",
+    "description": "Adds a read-only recall tool and terminal CLI over every readable v4 JSONL session log in this DSH home, across workspaces, subagents, and compacted or shadowed events. Call recall with action search (literal, case-insensitive text over messages, tool calls/results, todos, and turn errors; one text or up to 8 alternatives combined with OR; one best hit per session or per-event hits with session_id), list (sessions by recent activity), or read (one complete raw event plus neighbors, may be large, or format \"text\" for only its searchable text); scope \"workspace\" limits search and list to the caller's working directory. The recall tool also sees live in-memory events, excluding its own in-flight call. Recall never edits session logs; DSH still records the tool call and result. A derived cache under recall-cache in the DSH home speeds up repeat searches and can be turned off with DSH_RECALL_NO_CACHE=1; results never depend on it. DSH model shell calls expose DSH_RECALL_BIN (persistent terminals run the installed recall.cmd directly). Search does not cover reasoning, images, or session titles. Bulk search and list skip unreadable or unsupported logs with a warning."
+  }
+}

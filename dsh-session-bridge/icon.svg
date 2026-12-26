@@ -1,0 +1,18 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M17 5H28C30.2091 5 32 6.79086 32 9V14C32 16.2091 30.2091 18 28 18H27L23 22V18H17C14.7909 18 13 16.2091 13 14V9C13 6.79086 14.7909 5 17 5Z" fill="url(#session-bridge-back)"/>
+  <path d="M8 15H19C21.2091 15 23 16.7909 23 19V25C23 27.2091 21.2091 29 19 29H10L6 33V29C5.44772 29 5 28.5523 5 28V18C5 16.3431 6.34315 15 8 15Z" fill="url(#session-bridge-front)"/>
+  <path d="M9.5 22H18" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M15.5 19.5L18 22L15.5 24.5" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M27 10.5H18.5" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M21 8L18.5 10.5L21 13" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <defs>
+    <linearGradient id="session-bridge-back" x1="14" y1="6" x2="31" y2="20" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A9CEFF"/>
+      <stop offset="1" stop-color="#6FA3F7"/>
+    </linearGradient>
+    <linearGradient id="session-bridge-front" x1="6" y1="16" x2="22" y2="32" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7CB7FF"/>
+      <stop offset="1" stop-color="#3E58D6"/>
+    </linearGradient>
+  </defs>
+</svg>

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Default reasoning effort",
+    "description": "Choose the effort used when a request does not specify one (for example Max) from Settings → Models. The choice is saved as the native reasoning default of each capable pi-ai provider, so the model menu shows the real level and subagents follow it unless they choose their own."
+  }
+}
